@@ -13,7 +13,7 @@ To clone only a specific submodule repository, do:
     $ git submodule init <submodule-path>
     $ git submodule update --remote
 
-Wok will not **only** update the submodules references some days prior an official release.
+Wok will **only** update the submodules references some days prior an official release.
 So on main time, **PLEASE**, always use the **--remote** option to get the most recent changes for each submodule.
 
 As Wok is tracking the master branch for each submodule, so once, you run:
