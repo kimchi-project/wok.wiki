@@ -1,6 +1,6 @@
 # Getting the source code
 
-Wok Project uses Git for source versioning/controlling/management, and its remote and official repository is hosted at GitHub. To clone the source code into your local repository, you only need to execute this command:
+Wok Project uses Git for source versioning/controlling/management, and its remote and official repository is hosted  GitHub. To clone the source code into your local repository, you only need to execute this command:
 
 `    $ git clone https://github.com/kimchi-project/wok.git`
 
@@ -20,7 +20,8 @@ All patches are sent through our development mailing list hosted at [oVirt Proje
 
 Patches should be sent using **git-send-email** (use your Linux distro package manager to get it). A good point of start is described in the steps bellow:
 
-+ 1. Add into .git/config file the following content (modify the content between \<greater-than and less-than signs\> with your personal information):
+#### git-sendemail configuration
+Add into .git/config file the following content (modify the content between \<greater-than and less-than signs\> with your personal information):
 
 ```
 [alias]
@@ -33,9 +34,10 @@ Patches should be sent using **git-send-email** (use your Linux distro package m
     assume8bitEncoding = UTF-8
 ```
 
-This content is setting up two new Git aliases into your local repository configuration: makepatch and askreview. The first alias should be used to create patch files to be sent to community review (details how to use in subsection 3). The second alias should be used to send the patch to development mailing list (details how to use in subsection 4). In addition, the section [sendemail] sets up the addresses and arguments to be used by the askreview alias.
+This content is setting up two new Git aliases into your local repository configuration: makepatch and askreview.
+The first alias should be used to create patch files to be sent to community review (details how to use in subsection 3). The second alias should be used to send the patch to development mailing list (details how to use in subsection 4). In addition, the section [sendemail] sets up the addresses and arguments to be used by the askreview alias.
 
-+ 2. Commit changes to your local repository/branch:
+#### Commit changes
 
 `    $ git commit -s <files_modified>`
 
@@ -47,13 +49,13 @@ Issue #<number>: <issue_label>
 <message describing the bug fix>
 ```
 
-+ 3. Create the patch files:
+#### Create the patch files
 
 `    $ git makepatch origin/master`
 
 The origin/master branch can be changed to any other branch you want to use as base to create your patch.
 
-+ 4. Send patch to list
+#### Send patch to the mailing list
 
 `    $ git askreview *.patch`
 
