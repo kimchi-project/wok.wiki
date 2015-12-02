@@ -2,8 +2,7 @@ Wok provides some few plugins as Git submodules located in the *src/wok/plugins*
 
 To work with any of these submodules, it's necessary execute some basic steps, specially if you are planning to develop to any of these submodules in a full environment. Let's use Ginger as the submodule repository as example. After you have cloned the Wok project, all submodules will be located in the *src/wok/plugins* path but all them as empty directories. To clone the Ginger source code, execute:
 
-    $ cd src/wok/plugins/ginger
-    $ git submodule init .
+    $ git submodule init src/wok/plugins/ginger
     $ git submodule update
 
 This will populate the directory with the source code from the GitHub repository of Ginger project. However, when you add a submodule, Git stores in the main repository's index (Wok) the most recent commit of the submodule (Ginger, in our case). That means that as the code in the submodule’s repository updates, the same code will still be pulled on the repositories relying on the submodule. 
@@ -45,4 +44,4 @@ You need pay attention with this process. Once you updated the submodule's HEAD 
     
     no changes added to commit (use "git add" and/or "git commit -a")
 
-Since Wok project still don't a defined process to deal with submodules updates, let's be careful with committing this changes. :-D
+Since Wok project still doesn't have a defined process to deal with submodules updates, let's be careful with committing this changes. :-D
