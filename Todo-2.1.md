@@ -5,4 +5,5 @@
 - [ ] Proxy websockets port on nginx
 
 **UI**
+- [ ] Create a new logo for Wok
 - [ ] Display plugins logo on login page and "About" dialog
