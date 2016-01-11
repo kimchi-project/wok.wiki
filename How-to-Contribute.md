@@ -46,7 +46,7 @@ Add into .git/config file the following content (modify the content between \<gr
 This content is setting up two new Git aliases into your local repository configuration: makepatch and askreview.
 The first alias should be used to create patch files to be sent to community review (details how to use in subsection 3). The second alias should be used to send the patch to development mailing list (details how to use in subsection 4). In addition, the section [sendemail] sets up the addresses and arguments to be used by the askreview alias.
 
-#### Commit changes
+#### Commit changes locally
 
 `    $ git commit -s <files_modified>`
 
