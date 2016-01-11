@@ -1,4 +1,5 @@
 * [Getting the source code](#getting-the-source-code)
+ * [How to work with Wok submodules](https://github.com/kimchi-project/wok/wiki/How-to-Work-with-Wok-Submodules)
 * [Submitting changes](#submitting-changes)
  * [git-sendemail configuration](#git-sendemail-configuration)
  * [Commit changes locally](#commit-changes-locally)
