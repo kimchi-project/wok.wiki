@@ -91,10 +91,10 @@ Unless specified in a different way below, this project follows the [PEP8 guidel
 
 #### Cover letter
 Unless you're sending a trivial patch (typo fix, etc), we'll require a cover letter explaining:
-    * The goal of the contribution.
-    * How to test it. Make it easier for the community to test and assert it works.
-    * Known limitation.
-    * Changelog of the patches (what changed from the last version). This helps the reviewer identifying if a comment he/she made was attended to or not.
+* The goal of the contribution.
+* How to test it. Make it easier for the community to test and assert it works.
+* Known limitation.
+* Changelog of the patches (what changed from the last version). This helps the reviewer identifying if a comment he/she made was attended to or not.
 
 The cover letter also makes it easier to comment/approve the whole patch set by replying in the cover letter instead of replying +1 in each patch individually.
 
