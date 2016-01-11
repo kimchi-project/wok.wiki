@@ -1,3 +1,11 @@
+* [Getting the source code](#getting-the-source-code)
+* [Submitting changes](#submitting-changes)
+ * [git-sendemail configuration](#git-sendemail-configuration)
+ * [Commit changes locally](#commit-changes-locally)
+ * [Create the patch files](#create-the-patch-files)
+ * [Send patch to the mailing list](#send-patch-to-list)
+* [Getting your contribution accepted](#getting-your-contribution-accepted)
+
 # Getting the source code
 
 Wok Project uses Git for source versioning/controlling/management, and its remote and official repository is hosted  GitHub. To clone the source code into your local repository, you only need to execute this command:
@@ -16,9 +24,9 @@ All patches are sent through our development mailing list hosted at [oVirt Proje
 
 [http://lists.ovirt.org/mailman/listinfo/kimchi-devel](http://lists.ovirt.org/mailman/listinfo/kimchi-devel)
 
-**Make sure to be subscribed to mailing list prior to send patches.** Otherwise, your patches will not be delivered.
+**Make sure to subscribe to mailing list prior to send patches.** Otherwise, your patches will not be delivered.
 
-Patches should be sent using **git-send-email** (use your Linux distro package manager to get it). A good point of start is described in the steps bellow:
+Patches should be sent using **git-send-email** (use your Linux distribution package manager to get it). A good point of start is described in the steps bellow:
 
 #### git-sendemail configuration
 Add into .git/config file the following content (modify the content between \<greater-than and less-than signs\> with your personal information):
@@ -41,7 +49,7 @@ The first alias should be used to create patch files to be sent to community rev
 
 `    $ git commit -s <files_modified>`
 
-While writing the commit message, add the issue number in the first line if you are fixing some [issue](https://github.com/kimchi-project/wok/issues). An example is: 
+While writing the commit message, add the issue number in the first line if you are fixing some [issue](https://github.com/kimchi-project/wok/issues) as described below: 
 
 ```
 Issue #<number>: <issue_label>
@@ -62,3 +70,5 @@ The origin/master branch can be changed to any other branch you want to use as b
 The *.patch can be changed to a specific patch file, or a list of patches, like:
 
 `    $ git askreview 0001-Configure-to-ignore-changes-in-Wok-submodules.patch`
+
+# Getting your contribution accepted
