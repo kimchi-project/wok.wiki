@@ -17,6 +17,7 @@
  * [Build process](#build-process)
  * [Comments](#comments)
  * [Documentation](#documentation)
+ * [Mockmodel](#mockmodel)
 
 # Getting the source code
 
@@ -128,3 +129,7 @@ Keep your code clean. The code must be easy to follow and to maintain. Only use 
 #### Documentation
 Make sure to have the project documentation updated according to your changes.
 Basically, when an API is added/removed/changed, you will need to update the docs/API.md accordingly.
+
+#### Mockmodel
+Mockmodel is a fake model to simulate the real environment without making any changes in the system.
+When running wokd with "--test", the mockmodel is in action. It is really important for tests. So make sure to have it update according to your changes.
