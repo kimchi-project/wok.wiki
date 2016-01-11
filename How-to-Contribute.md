@@ -16,6 +16,7 @@
  * [Test your patch](#test-your-patch)
  * [Build process](#build-process)
  * [Comments](#comments)
+ * [Documentation](#documentation)
 
 # Getting the source code
 
@@ -123,3 +124,7 @@ Make sure to update the build process when needed. Test the RPM/DEB package gene
 
 #### Comments
 Keep your code clean. The code must be easy to follow and to maintain. Only use comments when necessary.
+
+#### Documentation
+Make sure to have the project documentation updated according to your changes.
+Basically, when an API is added/removed/changed, you will need to update the docs/API.md accordingly.
