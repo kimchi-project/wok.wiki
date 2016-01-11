@@ -4,7 +4,7 @@
  * [git-sendemail configuration](#git-sendemail-configuration)
  * [Commit changes locally](#commit-changes-locally)
  * [Create the patch files](#create-the-patch-files)
- * [Send patch to the mailing list](#send-patch-to-list)
+ * [Send patch to the mailing list](#send-patch-to-the-mailing-list)
 * [Getting your contribution accepted](#getting-your-contribution-accepted)
 
 # Getting the source code
