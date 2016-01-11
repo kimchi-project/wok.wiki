@@ -73,3 +73,30 @@ The *.patch can be changed to a specific patch file, or a list of patches, like:
 `    $ git askreview 0001-Configure-to-ignore-changes-in-Wok-submodules.patch`
 
 # Getting your contribution accepted
+
+Here's a few pointers that guides the reviewing process of all projects under kimchi-project (Ginger and all its plug-ins, Kimchi and WoK):
+
+* Cover letter: unless you're sending a trivial patch (typo fix, etc), we'll require a cover letter explaining:
+    * The goal of the contribution.
+    * How to test it. Make it easier for the community to test and assert it works.
+    * Changelog of the patches (what changed from the last version). This helps the reviewer identifying if a comment he/she made was attended to or not.
+
+* Make your patches small. Unless you've changed thousands of lines in the same file, break the contribution in smaller commits to make the review process easier.
+
+* Descriptive commit message. Again, for trivial patches it is ok to just write "Fixed a typo" and get it over with. Otherwise, you must explain the changes you've made with this specific commit. 
+
+* When fixing an issue from Github, do not just say "This fixes Github bug #X". You must provide a brief explanation of the bug and how you've fixed it. The developer must be able to understand the bug and the fix by just reading the git log and, if he/she requires more information about it (the bug discussion for example), he/she can access the github issue directly.
+
+* Keep your code clean. The code must be easy to follow and to maintain. Only use comments when necessary.
+
+* Copyright: pay attention to the copyright date. New files should contain only the current year, while older files will contain the year it was created and the year it was last modified.
+
+* Imports: we keep the python imports in alphabetical order to make it easier to look for a specific import. Relative imports are kept after the absolute imports in alphabetical order as well.
+
+* make check-local: all contributions must pass the "make check-local" verification. It will check for any unused strings in i18n, unused variables and pep8 warnings/errors.
+
+* rpm/.deb builds: if the contribution breaks the RPM/.deb build, it will not be accepted. It is not a common scenario but it happens when adding new models or modules.
+
+* unit tests: all contributions must have unit test support, if applicable. At the very least the contribution must *not* break any additional unit tests.
+
+* Use the cover letter wisely. The cover letter is the place where you explain the goal of your patches, how to test it, known limitations and so on. It also makes it easier to comment/approve the whole patch set by replying in the cover letter instead of replying +1 in each patch individually.
