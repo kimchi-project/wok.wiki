@@ -6,6 +6,16 @@
  * [Create the patch files](#create-the-patch-files)
  * [Send patch to the mailing list](#send-patch-to-the-mailing-list)
 * [Getting your contribution accepted](#getting-your-contribution-accepted)
+ * [Code style](#code-style)
+ * [Cover letter](#cover-letter)
+ * [Commit message](#commit-message)
+ * [Patchset](#patchset)
+ * [Copyright](#copyright)
+ * [Imports](#imports)
+ * [Unit tests](#unit-tests)
+ * [Test your patch](#test-your-patch)
+ * [Build process](#build-process)
+ * [Comments](#comments)
 
 # Getting the source code
 
@@ -105,7 +115,7 @@ We keep the python imports in alphabetical order to make it easier to look for a
 #### Unit tests
 All contributions must have unit test support, if applicable. At the very least the contribution must *not* break any additional unit tests.
 
-#### Test your patch before applying
+#### Test your patch
 All contributions must pass the "make check" and "make check-local" verifications. It will check for any unused i18n strings, unused variables and pep8 warnings/errors. And also confirm your changes do not add cause regression.
 
 #### Build process
