@@ -3,7 +3,7 @@
 **Backend**
 - [ ] Support plugins logo
 - [ ] Proxy websockets port on nginx (alinefm)
-- [ ] User log support
+- [ ] User log support (lucio)
 
 **UI**
 - [ ] Create a new logo for Wok
