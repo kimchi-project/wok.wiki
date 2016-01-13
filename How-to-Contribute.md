@@ -18,6 +18,7 @@
  * [Comments](#comments)
  * [Documentation](#documentation)
  * [Mockmodel](#mockmodel)
+ * [UI Development](#ui-development)
 
 # Getting the source code
 
@@ -133,3 +134,10 @@ Basically, when an API is added/removed/changed, you will need to update the doc
 #### Mockmodel
 Mockmodel is a fake model to simulate the real environment without making any changes in the system.
 When running wokd with "--test", the mockmodel is in action. It is really important for tests. So make sure to have it update according to your changes.
+
+#### UI Development
+Make sure to update the CSS files when modifying the SCSS files by running:     
+                                                                               
+    $ sudo make -C ui/css css 
+
+The modification added to the application CSS file must be added as part of your patch.
