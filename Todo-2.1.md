@@ -2,7 +2,7 @@
 ------------
 **Backend**
 - [ ] Support plugins logo
-- [ ] Proxy websockets port on nginx (alinefm)
+- [x] Proxy websockets port on nginx (alinefm)
 - [ ] User log support (lcorreia)
 
 **UI**
