@@ -3,6 +3,7 @@
 **Backend**
 - [ ] i18n support for user activity log
 - [ ] Allow user enable/disable plugins
+- [ ] Make session timeout configurable
 
 **UI**
 - [ ] i18n support for navigation bar
