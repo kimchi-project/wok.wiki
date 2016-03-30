@@ -2,7 +2,7 @@
 ------------
 **Backend**
 - [ ] i18n support for user activity log (lcorreia)
-- [ ] Allow user enable/disable plugins
+- [ ] Allow user enable/disable plugins (rotru)
 - [ ] Make session timeout configurable
 - [ ] Make async task stoptable
 
