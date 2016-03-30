@@ -4,6 +4,7 @@
 - [ ] i18n support for user activity log
 - [ ] Allow user enable/disable plugins
 - [ ] Make session timeout configurable
+- [ ] Make async task stoptable
 
 **UI**
 - [ ] i18n support for navigation bar
