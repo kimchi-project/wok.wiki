@@ -9,3 +9,5 @@
 **UI**
 - [ ] i18n support for navigation bar
 - [ ] Allow user enable/disable plugins
+- [ ] Changes in wok.list.js to allow multi-selection (samhenri)
+- [ ] Mobile support for navigation bar
