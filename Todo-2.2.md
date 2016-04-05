@@ -3,8 +3,8 @@
 **Backend**
 - [ ] i18n support for user activity log (lcorreia)
 - [ ] Allow user enable/disable plugins (rotru)
-- [ ] Make session timeout configurable
-- [ ] Make async task stoptable
+- [ ] Make session timeout configurable (ziviani)
+- [ ] Make async task stoptable (pvital)
 
 **UI**
 - [ ] i18n support for navigation bar
