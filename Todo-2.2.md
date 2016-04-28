@@ -9,6 +9,6 @@
 **UI**
 - [ ] i18n support for navigation bar
 - [ ] Allow user enable/disable plugins
-- [x] Changes in wok.list.js to allow multi-selection (samhenri)
-- [x] Changes in wok.list.js for mobile support (samhenri)
-- [ ] Mobile support for navigation bar
+- [x] Changes in wok.list.js to allow multi-selection (samhenri) - Issue [#10 (Gingerbase)](https://github.com/kimchi-project/gingerbase/issues/10 "Provide an option to delete multiple debug reports at once")
+- [x] Changes in wok.list.js for mobile support (samhenri) - Issue [#17 (Wok)](https://github.com/kimchi-project/wok/issues/17 "Mobile design")
+- [ ] Mobile support for navigation bar (samhenri) - Issue [#17 (Wok)](https://github.com/kimchi-project/wok/issues/17 "Mobile design")
