@@ -1,7 +1,7 @@
 2.2 Development Phase (ends 06/01/2016)
 ------------
 **Backend**
-- [ ] i18n support for user activity log (lcorreia)
+- [x] i18n support for user activity log (lcorreia)
 - [ ] Allow user enable/disable plugins (rotru)
 - [x] Make session timeout configurable (alinefm)
 - [ ] Make async task stoptable (pvital)
