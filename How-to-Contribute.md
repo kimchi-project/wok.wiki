@@ -19,7 +19,7 @@
  * [Documentation](#documentation)
  * [Mockmodel](#mockmodel)
  * [UI Development](#ui-development)
-* [How to contribute translations](#contributing-translations)
+* [How to contribute translations](#how-to-contribute-translations)
 
 # Getting the source code
 
