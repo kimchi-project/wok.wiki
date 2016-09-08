@@ -39,7 +39,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | Logout                               |      |      | OK |           |
 |       **Wok Tab**      |
 | View User Log activity        |      |      | OK |           |
-| Filter User Log activity      |      |      |              |           |
+| Filter User Log activity      |      |      | [Issue #144](https://github.com/kimchi-project/wok/issues/144#issuecomment-245750061) |           |
 | Do advanced search (all fields) |      |      |              |           |
 | Download User Log activity from advanced search |      |      |              |           |
 | Download User Log activity from default search |      |      | OK |           |
