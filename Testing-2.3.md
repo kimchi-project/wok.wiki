@@ -22,12 +22,12 @@ Please, make sure to test on different browsers and also on mobile ones
 | make check                    |      |      | OK |           |
 | make rpm / make deb           |      |      | OK |           |
 | rpm / deb install             |      |      | OK |           |
-| rpm / deb uninstall           |      |      |              |           |
-| autogen from dist tarball     |      |      |              |           |
-| make from dist tarball        |      |      |              |           |
-| make check from dist tarball  |      |      |              |           |
-| make rpm from dist tarball    |      |      |              |           |
-| service wokd start         |      |      | OK |           |
+| rpm / deb uninstall           |      |      | OK |           |
+| autogen from dist tarball     |      |      | OK |           |
+| make from dist tarball        |      |      | OK |           |
+| make check from dist tarball  |      |      | OK |           |
+| make rpm from dist tarball    |      |      | OK |           |
+| service wokd start            |      |      | OK |           |
 |       **Authentication**      |
 | PAM authentication as admin         |      |      | OK |           |
 | PAM authentication as user          |      |      | OK |           |
@@ -35,14 +35,17 @@ Please, make sure to test on different browsers and also on mobile ones
 | LDAP authentication as admin        |      |      |              |           |
 | LDAP authentication as user         |      |      |              |           |
 | LDAP authentication with invalid credentials |      |      |              |           |
-| Change language/locale at login      |      |      |              |           |
+| Change language/locale at login      |      |      | OK. [^1] |           |
 | Logout                               |      |      | OK |           |
 |       **Wok Tab**      |
 | View User Log activity        |      |      | OK |           |
 | Filter User Log activity      |      |      | [Issue #144](https://github.com/kimchi-project/wok/issues/144#issuecomment-245750061) |           |
-| Do advanced search (all fields) |      |      |              |           |
-| Download User Log activity from advanced search |      |      |              |           |
+| Do advanced search (all fields) |      |      | [Issue #159] (https://github.com/kimchi-project/wok/issues/159) |           |
+| Download User Log activity from advanced search |      |      | Depends on [Issue #159] (https://github.com/kimchi-project/wok/issues/159) |           |
 | Download User Log activity from default search |      |      | OK |           |
 | View help page |      |      | OK |           |
 |       **Other features**      |
 | View About dialog |      |      | OK |           |
+
+
+[^1]: Worked but has lot of words not translated.
