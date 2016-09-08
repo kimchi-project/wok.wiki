@@ -17,32 +17,32 @@ Please, make sure to test on different browsers and also on mobile ones
 | Item                          | RHEL 7.2 | Fedora 24 | Ubuntu 16.04 | openSUSE 42.1 LEAP |
 | ----------------------------- |:--------:|:---------:|:------------:|:-------------:|
 |         **Build/Install**         |
-| autogen                       |      |  ok  |              |           |
-| make                          |      |  ok  |              |           |
-| make check                    |      |      |              |           |     
-| make rpm / make deb           |      |      |              |           |
-| rpm / deb install             |      |      |              |           |
+| autogen                       |      |  ok  | OK |           |
+| make                          |      |  ok  | OK |           |
+| make check                    |      |      | OK |           |
+| make rpm / make deb           |      |      | OK |           |
+| rpm / deb install             |      |      | OK |           |
 | rpm / deb uninstall           |      |      |              |           |
 | autogen from dist tarball     |      |      |              |           |
 | make from dist tarball        |      |      |              |           |
 | make check from dist tarball  |      |      |              |           |
 | make rpm from dist tarball    |      |      |              |           |
-| service wokd start         |      |      |              |           |
+| service wokd start         |      |      | OK |           |
 |       **Authentication**      |
-| PAM authentication as admin         |      |      |              |           |
-| PAM authentication as user          |      |      |              |           |
-| PAM authentication with invalid credentials |      |      |              |           |
+| PAM authentication as admin         |      |      | OK |           |
+| PAM authentication as user          |      |      | OK |           |
+| PAM authentication with invalid credentials |      |      | OK |           |
 | LDAP authentication as admin        |      |      |              |           |
 | LDAP authentication as user         |      |      |              |           |
 | LDAP authentication with invalid credentials |      |      |              |           |
 | Change language/locale at login      |      |      |              |           |
-| Logout                               |      |      |              |           |
+| Logout                               |      |      | OK |           |
 |       **Wok Tab**      |
-| View User Log activity        |      |      |              |           |
+| View User Log activity        |      |      | OK |           |
 | Filter User Log activity      |      |      |              |           |
 | Do advanced search (all fields) |      |      |              |           |
 | Download User Log activity from advanced search |      |      |              |           |
-| Download User Log activity from default search |      |      |              |           |
-| View help page |      |      |              |           |
+| Download User Log activity from default search |      |      | OK |           |
+| View help page |      |      | OK |           |
 |       **Other features**      |
-| View About dialog |      |      |              |           |
+| View About dialog |      |      | OK |           |
