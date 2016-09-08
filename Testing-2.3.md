@@ -17,8 +17,8 @@ Please, make sure to test on different browsers and also on mobile ones
 | Item                          | RHEL 7.2 | Fedora 24 | Ubuntu 16.04 | openSUSE 42.1 LEAP |
 | ----------------------------- |:--------:|:---------:|:------------:|:-------------:|
 |         **Build/Install**         |
-| autogen                       |      |      |              |           |
-| make                          |      |      |              |           |
+| autogen                       |      |  ok  |              |           |
+| make                          |      |  ok  |              |           |
 | make check                    |      |      |              |           |     
 | make rpm / make deb           |      |      |              |           |
 | rpm / deb install             |      |      |              |           |
