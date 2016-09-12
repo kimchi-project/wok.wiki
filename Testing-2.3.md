@@ -19,7 +19,7 @@ Please, make sure to test on different browsers and also on mobile ones
 |         **Build/Install**         |
 | autogen                       |      |  OK  | OK |           | OK |
 | make                          |      |  OK  | OK |           | OK |
-| make check                    |      | [Issue #160](https://github.com/kimchi-project/wok/issues/160) | OK |         | OK |
+| make check                    |      | [Issue #160](https://github.com/kimchi-project/wok/issues/160) | OK |         | [#163](https://github.com/kimchi-project/wok/issues/163) |
 | make rpm / make deb           |      |  OK  | OK |           |    |
 | rpm / deb install             |      |  OK  | OK |           |    |
 | rpm / deb uninstall           |      |  OK  | OK |           |    |
