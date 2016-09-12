@@ -40,12 +40,12 @@ Please, make sure to test on different browsers and also on mobile ones
 |       **Wok Tab**      |
 | View User Log activity        |      |      | OK |           | OK |
 | Filter User Log activity      |      |      | [Issue #144](https://github.com/kimchi-project/wok/issues/144#issuecomment-245750061) |         | OK |
-| Do advanced search (all fields) |      |      | [Issue #159] (https://github.com/kimchi-project/wok/issues/159) |           |    |
+| Do advanced search (all fields) |      |      | [Issue #159] (https://github.com/kimchi-project/wok/issues/159) |           | [#159] (https://github.com/kimchi-project/wok/issues/159) |
 | Download User Log activity from advanced search |      |      | Depends on [Issue #159] (https://github.com/kimchi-project/wok/issues/159) |           |    |
-| Download User Log activity from default search |      |      | OK |           |    |
-| View help page |      |      | OK |           |    |
+| Download User Log activity from default search |      |      | OK |           | OK |
+| View help page |      |      | OK |           | OK |
 |       **Other features**      |
-| View About dialog |      |      | OK |           |    |
+| View About dialog |      |      | OK |           | OK |
 
 
 [^1]: Worked but has lot of words not translated.
