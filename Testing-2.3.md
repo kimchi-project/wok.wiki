@@ -20,14 +20,14 @@ Please, make sure to test on different browsers and also on mobile ones
 | autogen                       |      |  OK  | OK |           | OK |
 | make                          |      |  OK  | OK |           | OK |
 | make check                    |      | [Issue #160](https://github.com/kimchi-project/wok/issues/160) | OK |         | [#163](https://github.com/kimchi-project/wok/issues/163) |
-| make rpm / make deb           |      |  OK  | OK |           |    |
-| rpm / deb install             |      |  OK  | OK |           |    |
-| rpm / deb uninstall           |      |  OK  | OK |           |    |
+| make rpm / make deb           |      |  OK  | OK |           | OK |
+| rpm / deb install             |      |  OK  | OK |           | OK |
+| rpm / deb uninstall           |      |  OK  | OK |           | OK |
 | autogen from dist tarball     |      |  OK  | OK |           |    |
 | make from dist tarball        |      |  OK  | OK |           |    |
 | make check from dist tarball  |      |  [Issue #160](https://github.com/kimchi-project/wok/issues/160)   | OK |           |    |
 | make rpm from dist tarball    |      |  [Issue #162](https://github.com/kimchi-project/wok/issues/162)    | OK |           |    |
-| service wokd start            |      |  OK | OK |           |    |
+| service wokd start            |      |  OK | OK |           | OK |
 |       **Authentication**      |
 | PAM authentication as admin                 |    | OK | OK |    | OK |
 | PAM authentication as user                  |    | OK | OK |    | OK |
