@@ -27,7 +27,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | make from dist tarball        |      |  OK  | OK |           |    |
 | make check from dist tarball  |      |  [Issue #160](https://github.com/kimchi-project/wok/issues/160)   | OK |           |    |
 | make rpm from dist tarball    |      |  [Issue #162](https://github.com/kimchi-project/wok/issues/162)    | OK |           |    |
-| service wokd start            |      |      | OK |           |    |
+| service wokd start            |      |  OK | OK |           |    |
 |       **Authentication**      |
 | PAM authentication as admin         |      |      | OK |               ||
 | PAM authentication as user          |      |      | OK |           |    |
