@@ -29,13 +29,13 @@ Please, make sure to test on different browsers and also on mobile ones
 | make rpm from dist tarball    |      |  [Issue #162](https://github.com/kimchi-project/wok/issues/162)    | OK |           |    |
 | service wokd start            |      |  OK | OK |           |    |
 |       **Authentication**      |
-| PAM authentication as admin         |    |  OK    | OK |               ||
-| PAM authentication as user          |    |  OK    | OK |           |    |
-| PAM authentication with invalid credentials |     | OK     | OK |             |  |
-| LDAP authentication as admin        |      |      |              |           |    |
-| LDAP authentication as user         |      |      |              |           |    |
-| LDAP authentication with invalid credentials |      |      |              |            |   |
-| Change language/locale at login      |      |      | OK. [^1] |           |    |
+| PAM authentication as admin                 |    | OK | OK |    | OK |
+| PAM authentication as user                  |    | OK | OK |    | OK |
+| PAM authentication with invalid credentials |    | OK | OK |    | OK |
+| LDAP authentication as admin                |    |    |    |    |    |
+| LDAP authentication as user                 |    |    |    |    |    |
+| LDAP authentication with invalid credentials |   |    |    |    |    |
+| Change language/locale at login             |    |    | OK. [^1] |    |    |
 | Logout                               |      |      | OK |           |    |
 |       **Wok Tab**      |
 | View User Log activity        |      |      | OK |           |    |
