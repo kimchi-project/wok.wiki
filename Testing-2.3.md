@@ -38,8 +38,8 @@ Please, make sure to test on different browsers and also on mobile ones
 | Change language/locale at login             |    |    | OK. [^1] |    | [#164](https://github.com/kimchi-project/wok/issues/164) |
 | Logout                                      |    |    | OK |    | OK |
 |       **Wok Tab**      |
-| View User Log activity        |      |      | OK |           |    |
-| Filter User Log activity      |      |      | [Issue #144](https://github.com/kimchi-project/wok/issues/144#issuecomment-245750061) |           |    |
+| View User Log activity        |      |      | OK |           | OK |
+| Filter User Log activity      |      |      | [Issue #144](https://github.com/kimchi-project/wok/issues/144#issuecomment-245750061) |         | OK |
 | Do advanced search (all fields) |      |      | [Issue #159] (https://github.com/kimchi-project/wok/issues/159) |           |    |
 | Download User Log activity from advanced search |      |      | Depends on [Issue #159] (https://github.com/kimchi-project/wok/issues/159) |           |    |
 | Download User Log activity from default search |      |      | OK |           |    |
