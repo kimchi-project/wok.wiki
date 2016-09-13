@@ -32,9 +32,9 @@ Please, make sure to test on different browsers and also on mobile ones
 | PAM authentication as admin                 | OK | OK | OK | OK | OK |
 | PAM authentication as user                  | OK | OK | OK | OK | OK |
 | PAM authentication with invalid credentials | OK | OK | OK | OK | OK |
-| LDAP authentication as admin                |    | OK |    | OK | OK |
-| LDAP authentication as user                 |    | OK |    | OK | OK |
-| LDAP authentication with invalid credentials |   | OK |    | OK | OK |
+| LDAP authentication as admin                | OK | OK |    | OK | OK |
+| LDAP authentication as user                 | OK | OK |    | OK | OK |
+| LDAP authentication with invalid credentials | OK | OK |    | OK | OK |
 | Change language/locale at login             | OK | OK [^1]   | OK. [^1] | OK. [^1] | [#164](https://github.com/kimchi-project/wok/issues/164) |
 | Logout                                      | OK | OK | OK | OK | OK |
 |       **Wok Tab**      |
@@ -43,9 +43,9 @@ Please, make sure to test on different browsers and also on mobile ones
 | Do advanced search (all fields) |      |      | [Issue #159] (https://github.com/kimchi-project/wok/issues/159) | [Issue #159] (https://github.com/kimchi-project/wok/issues/159) | [#159] (https://github.com/kimchi-project/wok/issues/159) |
 | Download User Log activity from advanced search |      |      | Depends on [Issue #159] (https://github.com/kimchi-project/wok/issues/159) | [Issue #159] (https://github.com/kimchi-project/wok/issues/159) |    |
 | Download User Log activity from default search |      |      | OK | OK | OK |
-| View help page |      |      | OK | OK | OK |
+| View help page |      | OK | OK | OK | OK |
 |       **Other features**      |
-| View About dialog |      |      | OK | OK | OK |
+| View About dialog |      | OK | OK | OK | OK |
 
 
 [^1]: Worked but has lot of words not translated.
