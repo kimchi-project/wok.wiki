@@ -50,4 +50,4 @@ Please, make sure to test on different browsers and also on mobile ones
 
 [^1]: Worked but has lot of words not translated.
 
-[^2]: Not available in PT-BR (probably other languages too), working in English. 
+[^2]: Not available in PT-BR (probably in other languages too), working in English. 
