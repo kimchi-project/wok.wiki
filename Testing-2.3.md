@@ -38,14 +38,14 @@ Please, make sure to test on different browsers and also on mobile ones
 | Change language/locale at login             |    |    | OK. [^1] | OK | [#164](https://github.com/kimchi-project/wok/issues/164) |
 | Logout                                      |    |    | OK | OK | OK |
 |       **Wok Tab**      |
-| View User Log activity        |      |      | OK |           | OK |
-| Filter User Log activity      |      |      | [Issue #144](https://github.com/kimchi-project/wok/issues/144#issuecomment-245750061) |         | OK |
-| Do advanced search (all fields) |      |      | [Issue #159] (https://github.com/kimchi-project/wok/issues/159) |           | [#159] (https://github.com/kimchi-project/wok/issues/159) |
-| Download User Log activity from advanced search |      |      | Depends on [Issue #159] (https://github.com/kimchi-project/wok/issues/159) |           |    |
-| Download User Log activity from default search |      |      | OK |           | OK |
-| View help page |      |      | OK |           | OK |
+| View User Log activity        |      |      | OK | OK | OK |
+| Filter User Log activity      |      |      | [Issue #144](https://github.com/kimchi-project/wok/issues/144#issuecomment-245750061) | OK | OK |
+| Do advanced search (all fields) |      |      | [Issue #159] (https://github.com/kimchi-project/wok/issues/159) | [Issue #159] (https://github.com/kimchi-project/wok/issues/159) | [#159] (https://github.com/kimchi-project/wok/issues/159) |
+| Download User Log activity from advanced search |      |      | Depends on [Issue #159] (https://github.com/kimchi-project/wok/issues/159) | [Issue #159] (https://github.com/kimchi-project/wok/issues/159) |    |
+| Download User Log activity from default search |      |      | OK | OK | OK |
+| View help page |      |      | OK | OK | OK |
 |       **Other features**      |
-| View About dialog |      |      | OK |           | OK |
+| View About dialog |      |      | OK | OK | OK |
 
 
 [^1]: Worked but has lot of words not translated.
