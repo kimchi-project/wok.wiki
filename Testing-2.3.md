@@ -20,13 +20,13 @@ Please, make sure to test on different browsers and also on mobile ones
 | autogen                       |  OK  |  OK  | OK | OK | OK |
 | make                          |  OK  |  OK  | OK | OK | OK |
 | make check                    | [Issue #160](https://github.com/kimchi-project/wok/issues/160) | [Issue #160](https://github.com/kimchi-project/wok/issues/160) | OK | [Issue #166](https://github.com/kimchi-project/wok/issues/166) | [#163](https://github.com/kimchi-project/wok/issues/163) |
-| make rpm / make deb           |  [Issue #167](https://github.com/kimchi-project/wok/issues/167) |  OK  | OK | OK | OK |
+| make rpm / make deb           | [Issue #167](https://github.com/kimchi-project/wok/issues/167) |  OK  | OK | OK | OK |
 | rpm / deb install             |      |  OK  | OK | OK | OK |
 | rpm / deb uninstall           |      |  OK  | OK | OK | OK |
 | autogen from dist tarball     | OK |  OK  | OK | OK | OK |
 | make from dist tarball        | OK |  OK  | OK | OK | OK |
 | make check from dist tarball  | [Issue #168](https://github.com/kimchi-project/wok/issues/168) |  [Issue #160](https://github.com/kimchi-project/wok/issues/160) | OK | [Issue #166](https://github.com/kimchi-project/wok/issues/166) | OK |
-| make rpm from dist tarball    |      |  [Issue #162](https://github.com/kimchi-project/wok/issues/162) | OK | OK         | OK |
+| make rpm from dist tarball    | [Issue #167](https://github.com/kimchi-project/wok/issues/167) |  [Issue #162](https://github.com/kimchi-project/wok/issues/162) | OK | OK         | OK |
 | service wokd start            | OK   |  OK | OK | OK | OK |
 |       **Authentication**      |
 | PAM authentication as admin                 | OK | OK | OK | OK | OK |
