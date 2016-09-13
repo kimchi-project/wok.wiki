@@ -36,7 +36,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | LDAP authentication as user                 |    |    |    | OK | OK |
 | LDAP authentication with invalid credentials |   |    |    | OK | OK |
 | Change language/locale at login             |    |    | OK. [^1] | OK | [#164](https://github.com/kimchi-project/wok/issues/164) |
-| Logout                                      |    |    | OK |    | OK |
+| Logout                                      |    |    | OK | OK | OK |
 |       **Wok Tab**      |
 | View User Log activity        |      |      | OK |           | OK |
 | Filter User Log activity      |      |      | [Issue #144](https://github.com/kimchi-project/wok/issues/144#issuecomment-245750061) |         | OK |
