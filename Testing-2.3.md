@@ -17,8 +17,8 @@ Please, make sure to test on different browsers and also on mobile ones
 | Item                          | RHEL 7.2 | Fedora 24 | Ubuntu 16.04 | openSUSE 42.1 LEAP | CentOS 7 |
 | ----------------------------- |:--------:|:---------:|:------------:|:-------------:|:-----------:|
 |         **Build/Install**         |
-| autogen                       |      |  OK  | OK |           | OK |
-| make                          |      |  OK  | OK |           | OK |
+| autogen                       |      |  OK  | OK | OK | OK |
+| make                          |      |  OK  | OK | OK | OK |
 | make check                    |      | [Issue #160](https://github.com/kimchi-project/wok/issues/160) | OK |         | [#163](https://github.com/kimchi-project/wok/issues/163) |
 | make rpm / make deb           |      |  OK  | OK |           | OK |
 | rpm / deb install             |      |  OK  | OK |           | OK |
