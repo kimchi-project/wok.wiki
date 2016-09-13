@@ -35,7 +35,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | LDAP authentication as admin                |    | [Issue #165](https://github.com/kimchi-project/wok/issues/165)   |    | OK | OK |
 | LDAP authentication as user                 |    |    |    | OK | OK |
 | LDAP authentication with invalid credentials |   |    |    | OK | OK |
-| Change language/locale at login             |    |    | OK. [^1] | OK | [#164](https://github.com/kimchi-project/wok/issues/164) |
+| Change language/locale at login             |    |    | OK. [^1] | OK. [^1] | [#164](https://github.com/kimchi-project/wok/issues/164) |
 | Logout                                      |    |    | OK | OK | OK |
 |       **Wok Tab**      |
 | View User Log activity        |      |      | OK | OK | OK |
