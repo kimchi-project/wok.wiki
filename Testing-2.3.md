@@ -20,9 +20,9 @@ Please, make sure to test on different browsers and also on mobile ones
 | autogen                       |      |  OK  | OK | OK | OK |
 | make                          |      |  OK  | OK | OK | OK |
 | make check                    |      | [Issue #160](https://github.com/kimchi-project/wok/issues/160) | OK | [Issue #166](https://github.com/kimchi-project/wok/issues/166)  | [#163](https://github.com/kimchi-project/wok/issues/163) |
-| make rpm / make deb           |      |  OK  | OK |           | OK |
-| rpm / deb install             |      |  OK  | OK |           | OK |
-| rpm / deb uninstall           |      |  OK  | OK |           | OK |
+| make rpm / make deb           |      |  OK  | OK | OK | OK |
+| rpm / deb install             |      |  OK  | OK | OK | OK |
+| rpm / deb uninstall           |      |  OK  | OK | OK | OK |
 | autogen from dist tarball     |      |  OK  | OK |           | OK |
 | make from dist tarball        |      |  OK  | OK |           | OK |
 | make check from dist tarball  |      |  [Issue #160](https://github.com/kimchi-project/wok/issues/160) | OK |           | OK |
