@@ -32,9 +32,9 @@ Please, make sure to test on different browsers and also on mobile ones
 | PAM authentication as admin                 | OK | OK | OK | OK | OK |
 | PAM authentication as user                  | OK | OK | OK | OK | OK |
 | PAM authentication with invalid credentials | OK | OK | OK | OK | OK |
-| LDAP authentication as admin                | OK | OK |    | OK | OK |
-| LDAP authentication as user                 | OK | OK |    | OK | OK |
-| LDAP authentication with invalid credentials | OK | OK |    | OK | OK |
+| LDAP authentication as admin                | OK | OK | OK | OK | OK |
+| LDAP authentication as user                 | OK | OK | OK | OK | OK |
+| LDAP authentication with invalid credentials | OK | OK | OK | OK | OK |
 | Change language/locale at login             | OK | OK [^1]   | OK. [^1] | OK. [^1] | [#164](https://github.com/kimchi-project/wok/issues/164) |
 | Logout                                      | OK | OK | OK | OK | OK |
 |       **Wok Tab**      |
