@@ -3,3 +3,5 @@
 
 ###Backlog 
 [Backlog](https://github.com/kimchi-project/wok/milestones/Backlog) - All the items we are thinking about but that we haven't yet targeted for a release are in the backlog.
+
+* Multi Hypervisor Management
