@@ -27,8 +27,8 @@ This table is copied from 2.3. Please, make sure that old issues are solved.
 | rpm / deb uninstall           | OK |  Depends on [Issue #182](https://github.com/kimchi-project/wok/issues/182) | OK | OK | OK |
 | autogen from dist tarball     | OK |  OK  | OK | OK | OK |
 | make from dist tarball        | OK |  OK  | OK | OK | OK |
-| make check from dist tarball  | [Issue #168](https://github.com/kimchi-project/wok/issues/168) |  [Issue #184](https://github.com/kimchi-project/wok/issues/184) | OK | [Issue #166](https://github.com/kimchi-project/wok/issues/166) | OK |
-| make rpm from dist tarball    | [Issue #167](https://github.com/kimchi-project/wok/issues/167) |  [Issue #162](https://github.com/kimchi-project/wok/issues/162) | OK | OK         | OK |
+| make check from dist tarball  | [Issue #168](https://github.com/kimchi-project/wok/issues/168) |  [Issue #160](https://github.com/kimchi-project/wok/issues/160) | OK | [Issue #166](https://github.com/kimchi-project/wok/issues/166) | OK |
+| make rpm from dist tarball    | [Issue #167](https://github.com/kimchi-project/wok/issues/167) |  [Issue #184](https://github.com/kimchi-project/wok/issues/184) | OK | OK         | OK |
 | service wokd start            | OK   |  OK | OK | OK | OK |
 |       **Authentication**      |
 | PAM authentication as admin                 | OK | OK | OK | OK | OK |
