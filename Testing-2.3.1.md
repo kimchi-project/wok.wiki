@@ -37,7 +37,7 @@ This table is copied from 2.3. Please, make sure that old issues are solved.
 | LDAP authentication as admin                | OK | OK | OK | OK | OK |
 | LDAP authentication as user                 | OK | OK | OK | OK | [Issue #187](https://github.com/kimchi-project/wok/issues/187) |
 | LDAP authentication with invalid credentials | OK | OK | OK | OK | OK |
-| Change language/locale at login             | OK | OK [^1]   | OK. [^1] | OK. [^1] | [#164](https://github.com/kimchi-project/wok/issues/164) |
+| Change language/locale at login             | OK | OK [^1]   | OK. [^1] | OK. [^1] | OK |
 | Logout                                      | OK | OK | OK | OK | OK |
 |       **Wok Tab**      |
 | View User Log activity        | [Issue #169](https://github.com/kimchi-project/wok/issues/169) | OK | OK | OK | OK |
