@@ -22,9 +22,9 @@ This table is copied from 2.3. Please, make sure that old issues are solved.
 | autogen                       |  OK  |  OK  | OK | OK | OK |
 | make                          |  OK  |  OK  | OK | OK | OK |
 | make check                    | [Issue #160](https://github.com/kimchi-project/wok/issues/160) | [Issue #160](https://github.com/kimchi-project/wok/issues/160) | OK | [Issue #166](https://github.com/kimchi-project/wok/issues/166) | [#183](https://github.com/kimchi-project/wok/issues/183) |
-| make rpm / make deb           | [Issue #167](https://github.com/kimchi-project/wok/issues/167) |  [Issue #182](https://github.com/kimchi-project/wok/issues/182)  | OK | OK | [Issue #185](https://github.com/kimchi-project/wok/issues/185) |
-| rpm / deb install             | OK |  Depends on [Issue #182](https://github.com/kimchi-project/wok/issues/182) | OK | OK | OK |
-| rpm / deb uninstall           | OK |  Depends on [Issue #182](https://github.com/kimchi-project/wok/issues/182) | OK | OK | OK |
+| make rpm / make deb           | [Issue #167](https://github.com/kimchi-project/wok/issues/167) |  OK | OK | OK | [Issue #185](https://github.com/kimchi-project/wok/issues/185) |
+| rpm / deb install             | OK |  OK | OK | OK | OK |
+| rpm / deb uninstall           | OK |  OK | OK | OK | OK |
 | autogen from dist tarball     | OK |  OK  | OK | OK | OK |
 | make from dist tarball        | OK |  OK  | OK | OK | OK |
 | make check from dist tarball  | [Issue #168](https://github.com/kimchi-project/wok/issues/168) |  [Issue #160](https://github.com/kimchi-project/wok/issues/160) | OK | [Issue #166](https://github.com/kimchi-project/wok/issues/166) | [Issue #186](https://github.com/kimchi-project/wok/issues/186) |
