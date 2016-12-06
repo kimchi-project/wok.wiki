@@ -27,7 +27,7 @@ This table is copied from 2.3. Please, make sure that old issues are solved.
 | rpm / deb uninstall           | OK |  OK | OK | OK | OK |
 | autogen from dist tarball     | OK |  OK  | OK | OK | OK |
 | make from dist tarball        | OK |  OK  | OK | OK | OK |
-| make check from dist tarball  | [Issue #168](https://github.com/kimchi-project/wok/issues/168) |  [Issue #160](https://github.com/kimchi-project/wok/issues/160) | OK | [Issue #166](https://github.com/kimchi-project/wok/issues/166) | [Issue #186](https://github.com/kimchi-project/wok/issues/186) |
+| make check from dist tarball  | [Issue #168](https://github.com/kimchi-project/wok/issues/168) |  [Issue #160](https://github.com/kimchi-project/wok/issues/160) | OK | OK | [Issue #186](https://github.com/kimchi-project/wok/issues/186) |
 | make rpm from dist tarball    | [Issue #167](https://github.com/kimchi-project/wok/issues/167) | OK | OK | OK         | OK |
 | service wokd start            | OK   | OK | OK | OK | OK |
 |       **Authentication**      |
