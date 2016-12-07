@@ -43,8 +43,8 @@ This table is copied from 2.3. Please, make sure that old issues are solved.
 | View User Log activity        | [Issue #169](https://github.com/kimchi-project/wok/issues/169) | OK | OK | OK | OK |
 | Filter User Log activity      | [Issue #144](https://github.com/kimchi-project/wok/issues/144) | [Issue #144](https://github.com/kimchi-project/wok/issues/144#issuecomment-245750061) | [#144](https://github.com/kimchi-project/wok/issues/144) | OK | OK |
 | Do advanced search (all fields) |    | OK | OK | OK  |  OK |
-| Download User Log activity from advanced search | OK | OK | OK | OK | OK |
-| Download User Log activity from default search | OK | OK | OK | OK | OK |
+| Download User Log activity from advanced search | OK | OK | [#189](https://github.com/kimchi-project/wok/issues/189) | OK | OK |
+| Download User Log activity from default search | OK | OK | [#189](https://github.com/kimchi-project/wok/issues/189) | OK | OK |
 | View help page | OK | OK [^2] | OK | OK | OK |
 |       **Other features**      |
 | View About dialog | OK | OK | OK | OK | OK |
