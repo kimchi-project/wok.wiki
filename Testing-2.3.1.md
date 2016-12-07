@@ -32,10 +32,10 @@ This table is copied from 2.3. Please, make sure that old issues are solved.
 | service wokd start            | OK   | OK | OK | OK | OK |
 |       **Authentication**      |
 | PAM authentication as admin                 | OK | OK | OK | OK | OK |
-| PAM authentication as user                  | OK | [Issue #187](https://github.com/kimchi-project/wok/issues/187) | OK | OK | [Issue #187](https://github.com/kimchi-project/wok/issues/187) |
+| PAM authentication as user                  | OK | [Issue #187](https://github.com/kimchi-project/wok/issues/187) | [#187](https://github.com/kimchi-project/wok/issues/187) | OK | [Issue #187](https://github.com/kimchi-project/wok/issues/187) |
 | PAM authentication with invalid credentials | OK | OK | OK | OK | OK |
 | LDAP authentication as admin                | OK | OK | OK | OK | OK |
-| LDAP authentication as user                 | OK | [Issue #187](https://github.com/kimchi-project/wok/issues/187) | OK | OK | [Issue #187](https://github.com/kimchi-project/wok/issues/187) |
+| LDAP authentication as user                 | OK | [Issue #187](https://github.com/kimchi-project/wok/issues/187) | [#187](https://github.com/kimchi-project/wok/issues/187) | OK | [Issue #187](https://github.com/kimchi-project/wok/issues/187) |
 | LDAP authentication with invalid credentials | OK | OK | OK | OK | OK |
 | Change language/locale at login             | OK | OK [^1]   | OK. [^1] | OK. [^1] | OK |
 | Logout                                      | OK | OK | OK | OK | OK |
