@@ -36,3 +36,9 @@ Here is a list of ports in the correct SElinux context on CentOS 7 and Fedora 25
 
     $ sudo semanage port -l|grep http_port
     http_port_t                    tcp      80, 81, 443, 488, 8008, 8009, 8443, 9000
+
+If none of these fit your environment, add a new port into http_port_t context with this command.
+
+    $ sudo semanage port -a -t http_port_t -p tcp 9002
+
+Just make sure no other context is using the port first.
