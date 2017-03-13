@@ -50,7 +50,7 @@ This table is copied from 2.3.1 Please, make sure that old issues are solved.
 |       **Settings**      |
 | Disable each plugin |   |   | OK |   |   |
 | Enable each plugin  |   |   | OK |   |   |
-| View help page      |   |   | [#205](https://github.com/kimchi-project/wok/issues/205) |   |   |
+| View help page      |   |   | [#205](https://github.com/kimchi-project/wok/issues/205) |   |[#205](https://github.com/kimchi-project/wok/issues/205)|
 |       **Other features**      |
 | View About dialog | OK | OK | OK | OK | OK |
 
