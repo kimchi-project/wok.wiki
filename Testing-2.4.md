@@ -35,7 +35,7 @@ This table is copied from 2.3.1 Please, make sure that old issues are solved.
 | PAM authentication as admin                 | OK | OK | OK | OK | OK |
 | PAM authentication as user                  | OK | [Issue #187](https://github.com/kimchi-project/wok/issues/187) | OK | OK | [Issue #206](https://github.com/kimchi-project/wok/issues/206) |
 | PAM authentication with invalid credentials | OK | OK | OK | OK | OK |
-| LDAP authentication as admin                | OK | OK | [#207](https://github.com/kimchi-project/wok/issues/207) | OK | OK |
+| LDAP authentication as admin                | OK | OK | [#207](https://github.com/kimchi-project/wok/issues/207) | OK | [Issue #207](https://github.com/kimchi-project/wok/issues/207) |
 | LDAP authentication as user                 | OK | [Issue #187](https://github.com/kimchi-project/wok/issues/187) | [#207](https://github.com/kimchi-project/wok/issues/207) | OK | [Issue #207](https://github.com/kimchi-project/wok/issues/207) |
 | LDAP authentication with invalid credentials | OK | OK | OK | OK | OK |
 | Change language/locale at login             | OK | OK [^1] | OK. [^1] | OK. [^1] | OK |
