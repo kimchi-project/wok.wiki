@@ -45,7 +45,7 @@ This table is copied from 2.3.1 Please, make sure that old issues are solved.
 | Do advanced search (all fields) |    | OK | OK | OK  |  OK |
 | Download User Log activity from advanced search | OK | OK | [#189](https://github.com/kimchi-project/wok/issues/189) | OK | OK |
 | Download User Log activity from default search | OK | OK | [#189](https://github.com/kimchi-project/wok/issues/189) | OK | OK |
-| View help page | OK | OK [^2] | OK | OK | OK |
+| View help page | OK | OK [^2] | [#205](https://github.com/kimchi-project/wok/issues/205) | OK | OK |
 |       **Settings**      |
 | Disable each plugin |   |   | OK |   |   |
 | Enable each plugin  |   |   | OK |   |   |
