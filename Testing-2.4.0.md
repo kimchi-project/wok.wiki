@@ -10,7 +10,7 @@
 }
 </style>
 
-2.4 Release Text Matrix
+2.4.0 Release Text Matrix
 =======================
 Please, make sure to test on different browsers and also on mobile ones
 
