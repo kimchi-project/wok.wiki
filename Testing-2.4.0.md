@@ -3,8 +3,8 @@
 Please, make sure to test on different browsers and also on mobile ones
 
 | Item                          | Fedora 25 | Ubuntu 1610 | openSUSE LEAP 42.2 | CentOS 7 |
-| ----------------------------- |:---------:|:-----------:|:------------------:|:--------:|
-|         Build/Install         |
+|------------------------------|:---------:|:-----------:|:------------------:|:--------:|
+|      **Build/Install**        |
 | autogen                       |    |    |    |    |
 | make                          |    |    |    |    |
 | make check                    |    |    |    |    |
@@ -17,7 +17,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | make check from dist tarball  |    |    |    |    |
 | make rpm from dist tarball    |    |    |    |    |
 | service wokd start            |    |    |    |    |
-|       Authentication      |
+|       **Authentication**      |
 | PAM authentication as admin                 |    |    |    |    |
 | PAM authentication as user                  |    |    |    |    |
 | PAM authentication with invalid credentials |    |    |    |    |
@@ -26,16 +26,16 @@ Please, make sure to test on different browsers and also on mobile ones
 | LDAP authentication with invalid credentials |    |    |    |    |
 | Change language/locale at login             |    |    |    |    |
 | Logout                                      |    |    |    |    |
-|       User Log      |
+|       **User Log**      |
 | View User Log activity        |    |    |    |    |
 | Filter User Log activity      |    |    |    |    |
 | Do advanced search  |    |    |    |    |
 | Download User Log activity from advanced search |    |    |    |    |
 | Download User Log activity from default search |    |    |    |    |
 | View help page |    |    |    |    |
-|       Settings      |
+|       **Settings**      |
 | Disable each plugin |    |    |    |    |
 | Enable each plugin  |    |    |    |    |
 | View help page      |    |    |    |    |
-|       Other features      |
+|       **Other features**      |
 | View About dialog |    |    |    |    |
