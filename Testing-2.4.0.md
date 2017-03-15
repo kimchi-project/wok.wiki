@@ -5,10 +5,10 @@ Please, make sure to test on different browsers and also on mobile ones
 | Item                          | Fedora 25 | Ubuntu 1610 | openSUSE LEAP 42.2 | CentOS 7 |
 |------------------------------|:---------:|:-----------:|:------------------:|:--------:|
 |      **Build/Install**        |
-| autogen                       |    |    |    |    |
-| make                          |    |    |    |    |
-| make check                    |    |    |    |    |
-| make check without sudo       |    |    |    |    |
+| autogen                       |    |    |  ok  |    |
+| make                          |    |    |  ok  |    |
+| make check                    |    |    |  https://github.com/kimchi-project/wok/issues/209 |    |
+| make check without sudo       |    |    | https://github.com/kimchi-project/wok/issues/210 |    |
 | make rpm / make deb           |    |    |    |    |
 | rpm / deb install             |    |    |    |    |
 | rpm / deb uninstall           |    |    |    |    |
