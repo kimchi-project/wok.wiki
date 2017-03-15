@@ -1,11 +1,9 @@
-240 Release Text Matrix
+2.4.0 Release Text Matrix
 =======================
 Please, make sure to test on different browsers and also on mobile ones
 
-This table is copied from 231 Please, make sure that old issues are solved 
-
 | Item                          | Fedora 25 | Ubuntu 1610 | openSUSE LEAP 42.2 | CentOS 7 |
-| ----------------------------- |:-----_---:|:--__-------:|:------------------:|:--------:|
+| ----------------------------- |:---------:|:-----------:|:------------------:|:--------:|
 |         Build/Install         |
 | autogen                       |    |    |    |    |
 | make                          |    |    |    |    |
