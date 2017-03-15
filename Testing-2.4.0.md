@@ -7,8 +7,8 @@ Please, make sure to test on different browsers and also on mobile ones
 |      **Build/Install**        |
 | autogen                       |    | OK |  OK  |    |
 | make                          |    | OK |  OK  |    |
-| make check                    |    | OK |  https://github.com/kimchi-project/wok/issues/209 |    |
-| make check without sudo       |    | OK | https://github.com/kimchi-project/wok/issues/210 |    |
+| make check                    |    | OK | [#209](https://github.com/kimchi-project/wok/issues/209) |    |
+| make check without sudo       |    | OK | [#210](https://github.com/kimchi-project/wok/issues/210) |    |
 | make rpm / make deb           |    | OK |    |    |
 | rpm / deb install             |    | OK |    |    |
 | rpm / deb uninstall           |    | OK |    |    |
