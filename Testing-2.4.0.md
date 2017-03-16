@@ -19,13 +19,13 @@ Please, make sure to test on different browsers and also on mobile ones
 | service wokd start            | OK | OK | OK |    |
 |       **Authentication**      |
 | PAM authentication as admin                 | OK | OK | OK |    |
-| PAM authentication as user                  |    | OK | OK |    |
-| PAM authentication with invalid credentials |    | OK | OK |    |
-| LDAP authentication as admin                |    | [#207](https://github.com/kimchi-project/wok/issues/207) |   OK |  |
-| LDAP authentication as user                 |    | [#207](https://github.com/kimchi-project/wok/issues/207) |  OK  |  |
-| LDAP authentication with invalid credentials |    | OK | OK   |  |
-| Change language/locale at login             |    | OK | OK  |  |
-| Logout                                      |    | OK | OK  |  |
+| PAM authentication as user                  | OK | OK | OK |    |
+| PAM authentication with invalid credentials | OK | OK | OK |    |
+| LDAP authentication as admin                | OK | [#207](https://github.com/kimchi-project/wok/issues/207) |   OK |  |
+| LDAP authentication as user                 | OK | [#207](https://github.com/kimchi-project/wok/issues/207) |  OK  |  |
+| LDAP authentication with invalid credentials | OK | OK | OK   |  |
+| Change language/locale at login             | [#212](https://github.com/kimchi-project/wok/issues/212) | OK | OK  |  |
+| Logout                                      | OK | OK | OK  |  |
 |       **User Log**      |
 | View User Log activity        |    | OK | OK |  |
 | Filter User Log activity      |    | OK | OK |  |
