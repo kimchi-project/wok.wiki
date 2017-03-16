@@ -15,10 +15,10 @@ Please, make sure to test on different browsers and also on mobile ones
 | autogen from dist tarball     | OK | OK | OK |    |
 | make from dist tarball        | OK | OK | OK |    |
 | make check from dist tarball  | [#211](https://github.com/kimchi-project/wok/issues/211) | OK | OK |    |
-| make rpm from dist tarball    |    | OK | OK |    |
-| service wokd start            |    | OK | OK |    |
+| make rpm from dist tarball    | OK | OK | OK |    |
+| service wokd start            | OK | OK | OK |    |
 |       **Authentication**      |
-| PAM authentication as admin                 |    | OK | OK |    |
+| PAM authentication as admin                 | OK | OK | OK |    |
 | PAM authentication as user                  |    | OK | OK |    |
 | PAM authentication with invalid credentials |    | OK | OK |    |
 | LDAP authentication as admin                |    | [#207](https://github.com/kimchi-project/wok/issues/207) |   OK |  |
