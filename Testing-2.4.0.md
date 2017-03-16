@@ -5,16 +5,16 @@ Please, make sure to test on different browsers and also on mobile ones
 | Item                          | Fedora 25 | Ubuntu 1610 | openSUSE LEAP 42.2 | CentOS 7 |
 |------------------------------|:---------:|:-----------:|:------------------:|:--------:|
 |      **Build/Install**        |
-| autogen                       |    | OK |  OK  |    |
-| make                          |    | OK |  OK  |    |
-| make check                    |    | OK | [#209](https://github.com/kimchi-project/wok/issues/209) |    |
-| make check without sudo       |    | OK | [#210](https://github.com/kimchi-project/wok/issues/210) |    |
-| make rpm / make deb           |    | OK | OK |    |
-| rpm / deb install             |    | OK | OK |    |
-| rpm / deb uninstall           |    | OK | OK |    |
-| autogen from dist tarball     |    | OK | OK |    |
-| make from dist tarball        |    | OK | OK |    |
-| make check from dist tarball  |    | OK | OK |    |
+| autogen                       | OK | OK |  OK  |    |
+| make                          | OK | OK |  OK  |    |
+| make check                    | OK | OK | [#209](https://github.com/kimchi-project/wok/issues/209) |    |
+| make check without sudo       | OK | OK | [#210](https://github.com/kimchi-project/wok/issues/210) |    |
+| make rpm / make deb           | OK | OK | OK |    |
+| rpm / deb install             | OK | OK | OK |    |
+| rpm / deb uninstall           | OK | OK | OK |    |
+| autogen from dist tarball     | OK | OK | OK |    |
+| make from dist tarball        | OK | OK | OK |    |
+| make check from dist tarball  | [#211](https://github.com/kimchi-project/wok/issues/211) | OK | OK |    |
 | make rpm from dist tarball    |    | OK | OK |    |
 | service wokd start            |    | OK | OK |    |
 |       **Authentication**      |
