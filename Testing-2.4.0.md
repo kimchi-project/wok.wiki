@@ -9,33 +9,33 @@ Please, make sure to test on different browsers and also on mobile ones
 | make                          |    | OK |  OK  |    |
 | make check                    |    | OK | [#209](https://github.com/kimchi-project/wok/issues/209) |    |
 | make check without sudo       |    | OK | [#210](https://github.com/kimchi-project/wok/issues/210) |    |
-| make rpm / make deb           |    | OK |    |    |
-| rpm / deb install             |    | OK |    |    |
-| rpm / deb uninstall           |    | OK |    |    |
-| autogen from dist tarball     |    | OK |    |    |
-| make from dist tarball        |    | OK |    |    |
-| make check from dist tarball  |    | OK |    |    |
-| make rpm from dist tarball    |    | OK |    |    |
-| service wokd start            |    | OK |    |    |
+| make rpm / make deb           |    | OK | OK |    |
+| rpm / deb install             |    | OK | OK |    |
+| rpm / deb uninstall           |    | OK | OK |    |
+| autogen from dist tarball     |    | OK | OK |    |
+| make from dist tarball        |    | OK | OK |    |
+| make check from dist tarball  |    | OK | OK |    |
+| make rpm from dist tarball    |    | OK | OK |    |
+| service wokd start            |    | OK | OK |    |
 |       **Authentication**      |
-| PAM authentication as admin                 |    | OK |    |    |
-| PAM authentication as user                  |    | OK |    |    |
-| PAM authentication with invalid credentials |    | OK |    |    |
-| LDAP authentication as admin                |    | [#207](https://github.com/kimchi-project/wok/issues/207) |    |    |
-| LDAP authentication as user                 |    | [#207](https://github.com/kimchi-project/wok/issues/207) |    |    |
-| LDAP authentication with invalid credentials |    | OK |    |    |
-| Change language/locale at login             |    | OK |    |    |
-| Logout                                      |    | OK |    |    |
+| PAM authentication as admin                 |    | OK | OK |    |
+| PAM authentication as user                  |    | OK | OK |    |
+| PAM authentication with invalid credentials |    | OK | OK |    |
+| LDAP authentication as admin                |    | [#207](https://github.com/kimchi-project/wok/issues/207) |   OK |  |
+| LDAP authentication as user                 |    | [#207](https://github.com/kimchi-project/wok/issues/207) |  OK  |  |
+| LDAP authentication with invalid credentials |    | OK | OK   |  |
+| Change language/locale at login             |    | OK | OK  |  |
+| Logout                                      |    | OK | OK  |  |
 |       **User Log**      |
-| View User Log activity        |    | OK |    |    |
-| Filter User Log activity      |    | OK |    |    |
-| Do advanced search  |    | OK |    |    |
-| Download User Log activity from advanced search |    | [#189](https://github.com/kimchi-project/wok/issues/189) |    |    |
-| Download User Log activity from default search |    | [#189](https://github.com/kimchi-project/wok/issues/189) |    |    |
-| View help page |    | [#205](https://github.com/kimchi-project/wok/issues/205) |    |    |
+| View User Log activity        |    | OK | OK |  |
+| Filter User Log activity      |    | OK | OK |  |
+| Do advanced search  |    | OK | OK |  |
+| Download User Log activity from advanced search |    | [#189](https://github.com/kimchi-project/wok/issues/189) | #189    |  |
+| Download User Log activity from default search |    | [#189](https://github.com/kimchi-project/wok/issues/189) | #189   |   |
+| View help page |    | [#205](https://github.com/kimchi-project/wok/issues/205) | #205   |    |
 |       **Settings**      |
-| Disable each plugin |    | OK |    |    |
-| Enable each plugin  |    | OK |    |    |
-| View help page      |    | [#205](https://github.com/kimchi-project/wok/issues/205) |    |    |
+| Disable each plugin |    | OK |  OK  |    |
+| Enable each plugin  |    | OK | OK   |    |
+| View help page      |    | [#205](https://github.com/kimchi-project/wok/issues/205) |  #205  |    |
 |       **Other features**      |
-| View About dialog |    | OK |    |    |
+| View About dialog |    | OK | OK  |    |
