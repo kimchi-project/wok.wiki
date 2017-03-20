@@ -27,12 +27,12 @@ Please, make sure to test on different browsers and also on mobile ones
 | Change language/locale at login             | [#212](https://github.com/kimchi-project/wok/issues/212) | OK | OK  | OK |
 | Logout                                      | OK | OK | OK  | OK |
 |       **User Log**      |
-| View User Log activity        | OK | OK | OK |  |
-| Filter User Log activity      | OK | OK | OK |  |
-| Do advanced search  | OK | OK | OK |  |
-| Download User Log activity from advanced search | OK | [#189](https://github.com/kimchi-project/wok/issues/189) | #189    |  |
-| Download User Log activity from default search | OK | [#189](https://github.com/kimchi-project/wok/issues/189) | #189   |   |
-| View help page | [#205](https://github.com/kimchi-project/wok/issues/205) |  | #205   |    |
+| View User Log activity        | OK | OK | OK | OK |
+| Filter User Log activity      | OK | OK | OK | OK |
+| Do advanced search  | OK | OK | OK | OK |
+| Download User Log activity from advanced search | OK | [#189](https://github.com/kimchi-project/wok/issues/189) | #189    | OK |
+| Download User Log activity from default search | OK | [#189](https://github.com/kimchi-project/wok/issues/189) | #189   | OK  |
+| View help page | [#205](https://github.com/kimchi-project/wok/issues/205) |  | [#205](https://github.com/kimchi-project/wok/issues/205)   |  [#205](https://github.com/kimchi-project/wok/issues/205)  |
 |       **Settings**      |
 | Disable each plugin |    | OK |  OK  |    |
 | Enable each plugin  |    | OK | OK   |    |
