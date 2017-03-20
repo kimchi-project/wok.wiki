@@ -34,8 +34,8 @@ Please, make sure to test on different browsers and also on mobile ones
 | Download User Log activity from default search | OK | [#189](https://github.com/kimchi-project/wok/issues/189) | #189   | OK  |
 | View help page | [#205](https://github.com/kimchi-project/wok/issues/205) |  | [#205](https://github.com/kimchi-project/wok/issues/205)   |  [#205](https://github.com/kimchi-project/wok/issues/205)  |
 |       **Settings**      |
-| Disable each plugin |    | OK |  OK  |    |
-| Enable each plugin  |    | OK | OK   |    |
-| View help page      | [#205](https://github.com/kimchi-project/wok/issues/205) | [#205](https://github.com/kimchi-project/wok/issues/205) |  #205  |    |
+| Disable each plugin |    | OK |  OK  | [#213](https://github.com/kimchi-project/wok/issues/213)   |
+| Enable each plugin  |    | OK | OK   |  [#213](https://github.com/kimchi-project/wok/issues/213)  |
+| View help page      | [#205](https://github.com/kimchi-project/wok/issues/205) | [#205](https://github.com/kimchi-project/wok/issues/205) |  [#205](https://github.com/kimchi-project/wok/issues/205)  |  [#205](https://github.com/kimchi-project/wok/issues/205)  |
 |       **Other features**      |
-| View About dialog | OK | OK | OK  |    |
+| View About dialog | OK | OK | OK  |  OK  |
