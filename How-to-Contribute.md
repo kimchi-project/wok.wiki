@@ -52,7 +52,7 @@ Add into .git/config file the following content (modify the content between \<gr
     askreview = send-email --no-signed-off-cc --smtp-server <your SMTP server> --from \"<your email address>\" --thread --annotate 
 [sendemail]
     to = Kimchi Devel <kimchi-devel@ovirt.org>
-    cc = Aline Manera <alinefm@linux.vnet.ibm.com>
+    cc = Aline Manera <aline.manera@gmail.com>
     suppresscc = all
     assume8bitEncoding = UTF-8
 ```
