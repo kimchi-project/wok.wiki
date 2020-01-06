@@ -1,5 +1,3 @@
-## Troubleshooting
-
 * [Firewall](#firewall)
 * [SELinux](#selinux)
 
